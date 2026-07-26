@@ -42,13 +42,13 @@ The purpose of this project is to **design, deploy, secure, monitor, test, and d
 
 ---
 
-# 🚀 Project Status
+# Project Status
 
 **Current Phase**
 
 > Active Directory Deployment & Corporate Network Configuration
 
-## ✅ Completed
+## Completed
 
 - [x] Created the Hyper-V virtual environment
 - [x] Deployed and configured a FortiGate virtual firewall
@@ -68,7 +68,7 @@ The purpose of this project is to **design, deploy, secure, monitor, test, and d
 - [x] Created the **corp.homelab.local** Active Directory forest
 - [x] Created the initial Organizational Unit structure
 
-## 🔄 In Progress
+## In Progress
 
 - [ ] Creating Active Directory users
 - [ ] Creating security groups
@@ -77,7 +77,7 @@ The purpose of this project is to **design, deploy, secure, monitor, test, and d
 - [ ] Expanding enterprise security controls
 - [ ] Improving documentation
 
-## 📅 Planned
+## Planned
 
 - [ ] Deploy Wazuh SIEM
 - [ ] Install Windows & Linux agents
@@ -92,7 +92,7 @@ The purpose of this project is to **design, deploy, secure, monitor, test, and d
 
 ---
 
-# 🎯 Lab Objectives
+# Lab Objectives
 
 The primary objectives of this homelab are to:
 
@@ -110,7 +110,7 @@ The primary objectives of this homelab are to:
 
 ---
 
-# 🏗 Current Architecture
+# Current Architecture
 
 ```text
                               Internet
@@ -156,7 +156,7 @@ The primary objectives of this homelab are to:
 
 ---
 
-# 🏢 Active Directory Environment
+# Active Directory Environment
 
 ## Domain
 
@@ -196,7 +196,7 @@ The Domain Controller remains in the default **Domain Controllers** OU.
 
 ---
 
-# 🔥 FortiGate Configuration
+# FortiGate Configuration
 
 Current functionality:
 
@@ -227,7 +227,7 @@ Current functionality:
 
 ---
 
-# 💻 Virtual Machines
+# Virtual Machines
 
 | Virtual Machine | Operating System | Role | Status |
 |-----------------|------------------|------|--------|
@@ -240,7 +240,7 @@ Current functionality:
 
 ---
 
-# 🛡 Security Design
+# Security Design
 
 ## Corporate Zone
 
@@ -265,7 +265,7 @@ Traffic between both zones is exclusively controlled by FortiGate.
 
 ---
 
-# 🗺 Project Roadmap
+# Project Roadmap
 
 <details>
 <summary><strong>Phase 1 — Virtual Infrastructure</strong></summary>
@@ -379,7 +379,7 @@ enterprise-security-homelab/
 
 ---
 
-# 📚 Documentation
+# Documentation
 
 | Document | Status |
 |-----------|--------|
@@ -396,7 +396,7 @@ Documentation will be progressively expanded throughout the project.
 
 ---
 
-# 🧠 Skills Demonstrated
+# Skills Demonstrated
 
 | Infrastructure | Security | Governance |
 |---------------|----------|------------|
@@ -409,7 +409,7 @@ Documentation will be progressively expanded throughout the project.
 
 ---
 
-# 🔒 Security & Privacy
+# Security & Privacy
 
 > [!IMPORTANT]
 > This repository is public.
@@ -429,7 +429,7 @@ All screenshots and configuration examples are reviewed and sanitized before pub
 
 ---
 
-# 🎓 Learning Outcomes
+# Learning Outcomes
 
 By completing this project I aim to demonstrate the ability to:
 
@@ -446,7 +446,7 @@ By completing this project I aim to demonstrate the ability to:
 
 ---
 
-# ⚠ Disclaimer
+# Disclaimer
 
 This homelab is intended **solely for education, cybersecurity training, and authorized testing**.
 
